@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="device" content="width=device-width, initial-scale=1.0">
+
+<title>Pizza Order Form</title>
+</head>
+
+<body>
+<header>
+	<div class="navbar">
+	<img src= "logo.png" alt=logo>
+	<span>PIZZA BY THE SLICE</span>
+	<nav>
+	<ul>
+	<li><a href="#">Home</a></li>
+	<li><a href="#">About</a></li>
+	<li><a href="#">Order Form</a></li>
+	</ul>
+	</nav>
+	</div>
+</header>
+
+<h1>Order Form</h1>
+<section class="container">
+
+<h2>Personal Details</h2>
+
+<form>
+
+<label for="fname">Full Name:<span>*</span></label>
+<input type="text" name="fname" id="fname" placeholder="First Name" required  min="5" max="60">
+<input type="text" name="lname" id="lname" placeholder="Last Name" required min="5" max="60"><br>
+
+<label for="email">Email Address:<span>*</span></label>
+<input type="email" name="email" id="email" placeholder="e.g.juandelacruz@gmail.com">
+
+<label for="number">Phone Number:<span>*</span></label>
+<input type="tel" id="phone" name="phone" min="7" max="11"><br>
+
+<label for="age"Age Field:<span>*</span></label>
+<input type="" id="age" name="age" min="" max=""><br><br>
+
+<h2>Pizza Selection</h2><br><br>
+
+<label for="p-size"Pizza Size:<span>*</span></label>
+<input type="radio" id="size" name="size" value="Small">
+<label for="size"Small</label>
+
+
+
+</form>
+</section>
+</body>
+</html>
